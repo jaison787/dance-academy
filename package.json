@@ -1,0 +1,12 @@
+{
+  "name": "dynamic-heroes",
+  "version": "1.0.0",
+  "scripts": {
+    "deploy-vercel": "vercel --prod",
+    "deploy-netlify": "netlify deploy --dir=. --prod"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0",
+    "vercel": "^32.0.0"
+  }
+}
